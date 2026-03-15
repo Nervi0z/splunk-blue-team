@@ -1,0 +1,174 @@
+<svg viewBox="0 0 900 240" xmlns="http://www.w3.org/2000/svg" width="900" height="240">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#020810"/><stop offset="100%" stop-color="#040c1a"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="b1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EF4444"/><stop offset="100%" stop-color="#EF4444" stop-opacity=".2"/>
+    </linearGradient>
+    <linearGradient id="b2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EAB308"/><stop offset="100%" stop-color="#EAB308" stop-opacity=".2"/>
+    </linearGradient>
+    <linearGradient id="b3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22C55E"/><stop offset="100%" stop-color="#22C55E" stop-opacity=".2"/>
+    </linearGradient>
+    <linearGradient id="b4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4"/><stop offset="100%" stop-color="#06B6D4" stop-opacity=".2"/>
+    </linearGradient>
+    <filter id="glow-title">
+      <feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="clip"><rect width="900" height="240"/></clipPath>
+  </defs>
+  <style>
+    .grid{stroke:#0a1628;stroke-width:.5;fill:none}
+    .corner{stroke:#7C3AED;stroke-width:1.5;fill:none}
+    .c1{stroke-dasharray:22;stroke-dashoffset:22;animation:dc .35s ease forwards .05s}
+    .c2{stroke-dasharray:22;stroke-dashoffset:22;animation:dc .35s ease forwards .15s}
+    .c3{stroke-dasharray:22;stroke-dashoffset:22;animation:dc .35s ease forwards .25s}
+    .c4{stroke-dasharray:22;stroke-dashoffset:22;animation:dc .35s ease forwards .35s}
+    .topline{stroke-dasharray:900;stroke-dashoffset:900;animation:dl 1s ease forwards .4s}
+    .q0{opacity:0;animation:fi .12s ease forwards .55s}
+    .q1{opacity:0;animation:fi .12s ease forwards .65s}
+    .q2{opacity:0;animation:fi .12s ease forwards .75s}
+    .q3{opacity:0;animation:fi .12s ease forwards .85s}
+    .q4{opacity:0;animation:fi .12s ease forwards .95s}
+    .q5{opacity:0;animation:fi .12s ease forwards 1.05s}
+    .q6{opacity:0;animation:fi .12s ease forwards 1.15s}
+    .th{opacity:0;animation:fi .2s ease forwards 1.28s}
+    .r0{opacity:0;animation:su .2s ease forwards 1.42s}
+    .r1{opacity:0;animation:su .2s ease forwards 1.58s}
+    .r2{opacity:0;animation:su .2s ease forwards 1.74s}
+    .r3{opacity:0;animation:su .2s ease forwards 1.9s}
+    .r4{opacity:0;animation:su .2s ease forwards 2.06s}
+    .bar1{animation:bw1 .5s ease forwards 1.48s;transform-origin:left;transform:scaleX(0)}
+    .bar2{animation:bw2 .5s ease forwards 1.64s;transform-origin:left;transform:scaleX(0)}
+    .bar3{animation:bw3 .5s ease forwards 1.8s;transform-origin:left;transform:scaleX(0)}
+    .bar4{animation:bw4 .5s ease forwards 1.96s;transform-origin:left;transform:scaleX(0)}
+    .st{opacity:0;animation:fi .3s ease forwards 2.2s}
+    .title{font-family:'JetBrains Mono','Courier New',monospace;font-weight:700;font-size:34px;fill:url(#titleGrad);filter:url(#glow-title);opacity:0;animation:fi .6s ease forwards 1.7s}
+    .sub{font-family:'JetBrains Mono','Courier New',monospace;font-size:11px;fill:#94A3B8;opacity:0;animation:fi .5s ease forwards 1.95s}
+    .tag{opacity:0}
+    .tg1{animation:tp .3s ease forwards 2.2s}.tg2{animation:tp .3s ease forwards 2.35s}
+    .tg3{animation:tp .3s ease forwards 2.5s}.tg4{animation:tp .3s ease forwards 2.65s}
+    .tg5{animation:tp .3s ease forwards 2.8s}
+    .rp{opacity:0;animation:fi .5s ease forwards 2.7s}
+    .rpu{animation:rpu 3s ease-in-out infinite 3s}
+    .pt{animation:fl 3.5s ease-in-out infinite;opacity:.4}
+    .pa{animation-delay:0s}.pb{animation-delay:.8s}.pc{animation-delay:1.6s}
+    .pd{animation-delay:2.4s}.pe{animation-delay:.4s}.pf{animation-delay:1.2s}
+    .cur{animation:blink 1s step-end infinite 2.3s}
+    @keyframes dc{to{stroke-dashoffset:0}}
+    @keyframes dl{to{stroke-dashoffset:0}}
+    @keyframes fi{to{opacity:1}}
+    @keyframes su{0%{opacity:0;transform:translateY(4px)}100%{opacity:1;transform:translateY(0)}}
+    @keyframes tp{0%{opacity:0;transform:translateY(5px)}100%{opacity:1;transform:translateY(0)}}
+    @keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+    @keyframes rpu{0%,100%{opacity:.7}50%{opacity:1}}
+    @keyframes blink{0%,100%{opacity:1}50%{opacity:0}}
+    @keyframes bw1{to{transform:scaleX(1)}}
+    @keyframes bw2{to{transform:scaleX(.72)}}
+    @keyframes bw3{to{transform:scaleX(.45)}}
+    @keyframes bw4{to{transform:scaleX(.28)}}
+  </style>
+
+  <g clip-path="url(#clip)">
+    <rect width="900" height="240" fill="url(#bg)"/>
+    <line class="grid" x1="0" y1="30"  x2="900" y2="30"/><line class="grid" x1="0" y1="60"  x2="900" y2="60"/>
+    <line class="grid" x1="0" y1="90"  x2="900" y2="90"/><line class="grid" x1="0" y1="120" x2="900" y2="120"/>
+    <line class="grid" x1="0" y1="150" x2="900" y2="150"/><line class="grid" x1="0" y1="180" x2="900" y2="180"/>
+    <line class="grid" x1="0" y1="210" x2="900" y2="210"/>
+    <line class="grid" x1="90"  y1="0" x2="90"  y2="240"/><line class="grid" x1="180" y1="0" x2="180" y2="240"/>
+    <line class="grid" x1="270" y1="0" x2="270" y2="240"/><line class="grid" x1="360" y1="0" x2="360" y2="240"/>
+    <line class="grid" x1="450" y1="0" x2="450" y2="240"/><line class="grid" x1="540" y1="0" x2="540" y2="240"/>
+    <line class="grid" x1="630" y1="0" x2="630" y2="240"/><line class="grid" x1="720" y1="0" x2="720" y2="240"/>
+    <line class="grid" x1="810" y1="0" x2="810" y2="240"/>
+    <line class="topline" x1="22" y1="9" x2="878" y2="9" stroke="url(#accentGrad)" stroke-width="1.5" fill="none"/>
+    <path class="corner c1" d="M22 32 L22 20 L34 20"/><path class="corner c2" d="M878 32 L878 20 L866 20"/>
+    <path class="corner c3" d="M22 208 L22 220 L34 220"/><path class="corner c4" d="M878 208 L878 220 L866 220"/>
+    <circle class="pt pa" cx="12" cy="55"  r="1.5" fill="#7C3AED"/><circle class="pt pb" cx="8"  cy="100" r="1"   fill="#06B6D4"/>
+    <circle class="pt pc" cx="15" cy="148" r="1.5" fill="#7C3AED"/><circle class="pt pd" cx="7"  cy="192" r="1"   fill="#06B6D4"/>
+    <circle class="pt pe" cx="18" cy="76"  r="1"   fill="#06B6D4"/><circle class="pt pf" cx="11" cy="168" r="1.5" fill="#7C3AED"/>
+    <circle class="pt pb" cx="888" cy="50"  r="1.5" fill="#7C3AED"/><circle class="pt pc" cx="892" cy="95"  r="1"   fill="#06B6D4"/>
+    <circle class="pt pa" cx="885" cy="145" r="1.5" fill="#7C3AED"/><circle class="pt pd" cx="893" cy="190" r="1"   fill="#06B6D4"/>
+    <circle class="pt pf" cx="882" cy="72"  r="1"   fill="#06B6D4"/><circle class="pt pe" cx="889" cy="168" r="1.5" fill="#7C3AED"/>
+
+    <!-- SPL query -->
+    <text font-family="'JetBrains Mono','Courier New',monospace" font-size="10px" x="40" y="47">
+      <tspan class="q0" fill="#7C3AED">index=</tspan><tspan class="q1" fill="#22C55E">"security"</tspan>
+      <tspan class="q2" fill="#94A3B8" dx="4">sourcetype=</tspan><tspan class="q3" fill="#22C55E">"WinEventLog:Security"</tspan>
+      <tspan class="q4" fill="#94A3B8" dx="4">EventCode=4625</tspan>
+      <tspan class="q5" fill="#EAB308" dx="4">| stats count by</tspan>
+      <tspan class="q6" fill="#06B6D4" dx="4">Account_Name</tspan>
+    </text>
+
+    <text class="th" font-family="'JetBrains Mono','Courier New',monospace" font-size="8.5px" x="40" y="62" fill="#555">ACCOUNT_NAME                           COUNT        DISTRIBUTION</text>
+    <line x1="40" y1="65" x2="640" y2="65" stroke="#0d1f3a" stroke-width=".8" opacity="0" style="animation:fi .1s ease forwards 1.3s"/>
+
+    <g class="r0">
+      <text font-family="'JetBrains Mono','Courier New',monospace" font-size="9.5px" x="40" y="79" fill="#E6EDF3">administrator</text>
+      <text font-family="'JetBrains Mono','Courier New',monospace" font-size="9.5px" x="240" y="79" fill="#EF4444" font-weight="700">4,847</text>
+      <rect class="bar1" x="300" y="71" width="240" height="10" rx="2" fill="url(#b1)"/>
+    </g>
+    <g class="r1">
+      <text font-family="'JetBrains Mono','Courier New',monospace" font-size="9.5px" x="40" y="96" fill="#E6EDF3">svc_backup</text>
+      <text font-family="'JetBrains Mono','Courier New',monospace" font-size="9.5px" x="240" y="96" fill="#EAB308" font-weight="700">3,491</text>
+      <rect class="bar2" x="300" y="88" width="240" height="10" rx="2" fill="url(#b2)"/>
+    </g>
+    <g class="r2">
+      <text font-family="'JetBrains Mono','Courier New',monospace" font-size="9.5px" x="40" y="113" fill="#E6EDF3">jsmith</text>
+      <text font-family="'JetBrains Mono','Courier New',monospace" font-size="9.5px" x="240" y="113" fill="#94A3B8">2,183</text>
+      <rect class="bar3" x="300" y="105" width="240" height="10" rx="2" fill="url(#b3)"/>
+    </g>
+    <g class="r3">
+      <text font-family="'JetBrains Mono','Courier New',monospace" font-size="9.5px" x="40" y="130" fill="#E6EDF3">ANONYMOUS LOGON</text>
+      <text font-family="'JetBrains Mono','Courier New',monospace" font-size="9.5px" x="240" y="130" fill="#EF4444" font-weight="700">1,362</text>
+      <rect class="bar4" x="300" y="122" width="240" height="10" rx="2" fill="url(#b1)"/>
+      <text font-family="'JetBrains Mono','Courier New',monospace" font-size="8px" x="548" y="130" fill="#EF4444">← REVIEW</text>
+    </g>
+    <text class="r4" font-family="'JetBrains Mono','Courier New',monospace" font-size="8.5px" x="40" y="147" fill="#7C3AED">// 4,847 failed logons on 'administrator' — possible brute force · EventCode=4625</text>
+
+    <line x1="40" y1="153" x2="640" y2="153" stroke="#0d1f3a" stroke-width=".8" opacity="0" style="animation:fi .1s ease forwards 2.1s"/>
+    <text class="st" font-family="'JetBrains Mono','Courier New',monospace" font-size="8.5px" x="40" y="165">
+      <tspan fill="#22C55E">Done</tspan><tspan fill="#555" dx="4">·</tspan>
+      <tspan fill="#94A3B8" dx="4">11,883 events · 0.84s</tspan><tspan fill="#555" dx="4">·</tspan>
+      <tspan fill="#06B6D4" dx="4">earliest=-24h latest=now</tspan>
+    </text>
+
+    <text class="title" x="40" y="197">splunk-blueteam</text>
+    <text class="sub" x="42" y="213">SPL reference · detection queries · threat hunting · SOC workflows</text>
+
+    <g class="tag tg1"><rect x="40" y="222" width="64" height="15" rx="3" fill="none" stroke="#7C3AED" stroke-width="1"/><circle cx="49" cy="229" r="2.5" fill="#7C3AED"/><text font-family="'JetBrains Mono','Courier New',monospace" font-size="8.5px" x="55" y="233" fill="#E6EDF3">Splunk</text></g>
+    <g class="tag tg2"><rect x="112" y="222" width="40" height="15" rx="3" fill="none" stroke="#06B6D4" stroke-width="1"/><circle cx="121" cy="229" r="2.5" fill="#06B6D4"/><text font-family="'JetBrains Mono','Courier New',monospace" font-size="8.5px" x="127" y="233" fill="#E6EDF3">SPL</text></g>
+    <g class="tag tg3"><rect x="160" y="222" width="44" height="15" rx="3" fill="none" stroke="#22C55E" stroke-width="1"/><circle cx="169" cy="229" r="2.5" fill="#22C55E"/><text font-family="'JetBrains Mono','Courier New',monospace" font-size="8.5px" x="175" y="233" fill="#E6EDF3">SOC</text></g>
+    <g class="tag tg4"><rect x="212" y="222" width="90" height="15" rx="3" fill="none" stroke="#EAB308" stroke-width="1"/><circle cx="221" cy="229" r="2.5" fill="#EAB308"/><text font-family="'JetBrains Mono','Courier New',monospace" font-size="8.5px" x="227" y="233" fill="#E6EDF3">Threat Hunt</text></g>
+    <g class="tag tg5"><rect x="310" y="222" width="76" height="15" rx="3" fill="none" stroke="#7C3AED" stroke-width="1"/><circle cx="319" cy="229" r="2.5" fill="#7C3AED"/><text font-family="'JetBrains Mono','Courier New',monospace" font-size="8.5px" x="325" y="233" fill="#E6EDF3">Blue Team</text></g>
+    <rect class="cur" x="42" y="233" width="6" height="2" fill="#7C3AED" opacity=".8"/>
+
+    <!-- RIGHT PANEL -->
+    <g class="rp rpu">
+      <rect x="688" y="36" width="182" height="170" rx="4" fill="#060f1e" stroke="#7C3AED" stroke-width="1"/>
+      <rect x="688" y="36" width="182" height="22" rx="4" fill="#0d1f3a"/>
+      <rect x="688" y="48" width="182" height="10" fill="#0d1f3a"/>
+      <circle cx="703" cy="47" r="4" fill="#7C3AED"/>
+      <text font-family="'JetBrains Mono','Courier New',monospace" font-size="9px" fill="#E6EDF3" x="713" y="51">SPL PIPELINE</text>
+      <line x1="698" y1="66" x2="860" y2="66" stroke="#0a1628" stroke-width="1"/>
+      <text font-family="'JetBrains Mono','Courier New',monospace" font-size="8.5px" fill="#06B6D4" x="698" y="80">search</text><text font-family="'JetBrains Mono','Courier New',monospace" font-size="8px" fill="#94A3B8" x="740" y="80">filter events</text>
+      <text font-family="'JetBrains Mono','Courier New',monospace" font-size="8.5px" fill="#06B6D4" x="698" y="95">| stats</text><text font-family="'JetBrains Mono','Courier New',monospace" font-size="8px" fill="#94A3B8" x="740" y="95">aggregate</text>
+      <text font-family="'JetBrains Mono','Courier New',monospace" font-size="8.5px" fill="#06B6D4" x="698" y="110">| timechart</text><text font-family="'JetBrains Mono','Courier New',monospace" font-size="8px" fill="#94A3B8" x="752" y="110">over time</text>
+      <text font-family="'JetBrains Mono','Courier New',monospace" font-size="8.5px" fill="#06B6D4" x="698" y="125">| eval</text><text font-family="'JetBrains Mono','Courier New',monospace" font-size="8px" fill="#94A3B8" x="733" y="125">compute fields</text>
+      <text font-family="'JetBrains Mono','Courier New',monospace" font-size="8.5px" fill="#06B6D4" x="698" y="140">| where</text><text font-family="'JetBrains Mono','Courier New',monospace" font-size="8px" fill="#94A3B8" x="738" y="140">filter results</text>
+      <text font-family="'JetBrains Mono','Courier New',monospace" font-size="8.5px" fill="#06B6D4" x="698" y="155">| sort</text><text font-family="'JetBrains Mono','Courier New',monospace" font-size="8px" fill="#94A3B8" x="730" y="155">order results</text>
+      <text font-family="'JetBrains Mono','Courier New',monospace" font-size="8.5px" fill="#06B6D4" x="698" y="170">| table</text><text font-family="'JetBrains Mono','Courier New',monospace" font-size="8px" fill="#94A3B8" x="733" y="170">format output</text>
+      <line x1="698" y1="178" x2="860" y2="178" stroke="#0a1628" stroke-width="1"/>
+      <text font-family="'JetBrains Mono','Courier New',monospace" font-size="8px" fill="#7C3AED" x="698" y="190">search → transform → present</text>
+      <text font-family="'JetBrains Mono','Courier New',monospace" font-size="8px" fill="#94A3B8" x="698" y="200">pipe (|) chains commands</text>
+    </g>
+  </g>
+</svg>
